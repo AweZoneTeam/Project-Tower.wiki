@@ -1,3 +1,3 @@
 # Scripting reference
 
-## [[Actor|Actor]]
+## [[Actor|Actor]] - main entity type
